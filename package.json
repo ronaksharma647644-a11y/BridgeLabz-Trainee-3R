@@ -1,0 +1,24 @@
+{
+  "name": "bridgelabz-trainee-3r",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ronaksharma647644-a11y/BridgeLabz-Trainee-3R.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ronaksharma647644-a11y/BridgeLabz-Trainee-3R/issues"
+  },
+  "homepage": "https://github.com/ronaksharma647644-a11y/BridgeLabz-Trainee-3R#readme",
+  "dependencies": {
+    "fs": "^0.0.1-security"
+  }
+}

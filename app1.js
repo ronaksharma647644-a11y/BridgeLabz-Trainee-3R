@@ -1,4 +1,4 @@
-import { createLog, updateLog } from "./function.js";
+const { createLog, updateLog } = require('./app.js')
 const fs = require("fs");
 const path = require("path");
 
@@ -10,4 +10,4 @@ function check(textFile) {
     updateLog(new Date(), "error", "Log file does not exist");
   }
 }
-export {check}
+module.exports = {check}
